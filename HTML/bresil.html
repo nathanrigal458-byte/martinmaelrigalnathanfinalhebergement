@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Brésil - Move Travel</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f9ff;
+      color: #333;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: linear-gradient(135deg, #009dff, #005b99);
+      padding: 15px 30px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 45px;
+    }
+
+    .site-name {
+      color: white;
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      margin-left: 20px;
+    }
+
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+
+    .page-header {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .page-header h1 {
+      font-size: 2.5rem;
+      color: #005b99;
+    }
+
+    .flag {
+      margin-top: 20px;
+      width: 120px;
+    }
+
+    h2 {
+      text-align: center;
+      margin: 30px 0;
+      color: #005b99;
+    }
+
+    h3 {
+      color: #005b99;
+    }
+
+   
+    .bloc {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      max-width: 1000px;
+      margin: 40px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .bloc img {
+      width: 300px;
+      border-radius: 12px;
+    }
+
+    .bloc.reverse {
+      flex-direction: row-reverse;
+    }
+
+    .infos {
+      display: flex;
+      gap: 30px;
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .infos img {
+      width: 300px;
+      border-radius: 12px;
+    }
+
+    .airbnb {
+      width: 200px;
+      margin-top: 15px;
+    }
+
+    .promo {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #009dff;
+    }
+
+    @media (max-width: 768px) {
+      .nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .bloc,
+      .bloc.reverse,
+      .infos {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .bloc img,
+      .infos img {
+        width: 100%;
+        max-width: 350px;
+      }
+
+.btn-reserver {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+
+  background: linear-gradient(135deg, #009dff, #005b99);
+  color: white;
+
+  padding: 16px 28px;
+  border-radius: 40px;
+
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(0, 91, 153, 0.4);
+
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-reserver:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 91, 153, 0.6);
+}
+
+    }
+  </style>
+</head>
+
+<body>
+
+ 
+  <nav class="nav">
+    <div class="nav-left">
+      <img src="logo.png" alt="Move Travel" class="logo">
+      <span class="site-name">Move Travel</span>
+    </div>
+
+    <div class="nav-links">
+      <a href="index1.html"target="_blank">Accueil</a>
+      <a href="grece.html"target="_blank">Grèce</a>
+      <a href="polynesie.html"target="_blank">Polynésie</a>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <h1>Le Brésil</h1>
+    <p>
+      Le Brésil est un pays vibrant connu pour sa culture, sa musique,
+      le carnaval de Rio et la forêt amazonienne.
+    </p>
+    <img src="flagbrasil.jpg" alt="Drapeau du Brésil" class="flag">
+  </header>
+
+  <h2>Rio de Janeiro</h2>
+
+  <section class="bloc reverse">
+    <a href="https://fr.wikipedia.org/wiki/Statue_du_Christ_R%C3%A9dempteur" target="_blank">
+<img src="statue rio.jpg" alt="Christ Rédempteur">
+    </a>
+    
+    <div>
+      <h3>Christ Rédempteur</h3>
+      <p>
+        Découvrez le Christ Rédempteur, symbole incontournable de Rio de Janeiro,
+        perché au sommet du mont Corcovado.
+      </p>
+    </div>
+  </section>
+
+  <section class="bloc">
+    <img src="le pain de sucre rio.jpg" alt="Pain de Sucre">
+    <div>
+      <h3>Le Pain de Sucre</h3>
+      <p>
+        Un panorama spectaculaire sur la baie de Guanabara et les plages mythiques.
+      </p>
+    </div>
+  </section>
+
+  <section class="bloc reverse">
+    <a href="https://www.youtube.com/watch?v=f2IpnYqoP-Q" target="_blank">
+<img src="carnaval.jpg" alt="Carnaval de Rio">
+    </a>
+    
+    <div>
+      <h3>Le Carnaval de Rio</h3>
+      <p>
+        Le plus grand carnaval du monde, une explosion de couleurs et de musique.
+      </p>
+    </div>
+  </section>
+
+  <section class="infos">
+    <img src="map rio.jpg" alt="Carte de Rio">
+    <div>
+      <h3>Comment s’y rendre</h3>
+      <p>
+        Vol direct possible vers l’aéroport Santos Dumont.
+      </p>
+<a href="https://www.airbnb.fr/s/Rio-de-Janeiro--State-of-Rio-de-Janeiro--Brazil/homes?refinement_paths%5B%5D=%2Fhomes&location=Rio+de+Janeiro%2C+State+of+Rio+de+Janeiro%2C+Brazil&checkin=2025-12-16&checkout=2025-12-24&date_picker_type=calendar&adults=2&children=0" target="_blank">
+<img src="airbnb.png" alt="Airbnb" class="airbnb">
+</a>
+      
+      <p class="promo">
+        Code <strong>movetravel10</strong> : -10% sur votre réservation.
+      </p>
+    </div>
+  </section>
+<a href="réservation.html" class="btn-reserver">✈️ Réserver</a>
+
+</body>
+</html>
+

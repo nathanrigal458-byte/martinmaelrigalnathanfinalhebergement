@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Polynésie - Move Travel</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f9ff;
+      color: #333;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: linear-gradient(135deg, #009dff, #005b99);
+      padding: 15px 30px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 45px;
+    }
+
+    .site-name {
+      color: white;
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      margin-left: 20px;
+    }
+
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+
+    .page-header {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .page-header h1 {
+      font-size: 2.5rem;
+      color: #005b99;
+    }
+
+    .flag {
+      margin-top: 20px;
+      width: 120px;
+    }
+
+    h2 {
+      text-align: center;
+      margin: 30px 0;
+      color: #005b99;
+    }
+
+    h3 {
+      color: #005b99;
+    }
+
+    .bloc {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      max-width: 1000px;
+      margin: 40px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .bloc img {
+      width: 300px;
+      border-radius: 12px;
+    }
+
+    .bloc.reverse {
+      flex-direction: row-reverse;
+    }
+
+    .infos {
+      display: flex;
+      gap: 30px;
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .infos img {
+      width: 300px;
+      border-radius: 12px;
+    }
+
+    .airbnb {
+      width: 200px;
+      margin-top: 15px;
+    }
+
+    .promo {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #009dff;
+    }
+
+    @media (max-width: 768px) {
+      .nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .bloc,
+      .bloc.reverse,
+      .infos {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .bloc img,
+      .infos img {
+        width: 100%;
+        max-width: 350px;
+      }
+.btn-reserver {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+
+  background: linear-gradient(135deg, #009dff, #005b99);
+  color: white;
+
+  padding: 16px 28px;
+  border-radius: 40px;
+
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(0, 91, 153, 0.4);
+
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-reserver:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 91, 153, 0.6);
+}
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="nav">
+    <div class="nav-left">
+      <img src="logo.png" alt="Move Travel" class="logo">
+      <span class="site-name">Move Travel</span>
+    </div>
+
+    <div class="nav-links">
+      <a href="index1.html" target="_blank">Accueil</a>
+      <a href="bresil.html"target="_blank">Brésil</a>
+      <a href="grece.html"target="_blank">Grèce</a>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <h1>La Polynésie</h1>
+    <p>
+      La Polynésie est une vaste région insulaire située dans l'océan Pacifique, 
+      comprenant environ 5 millions de kilomètres carrés.
+    </p>
+    <img src="drapeaupolynesie.jpg" alt="Drapeau de la Polynésie" class="flag">
+  </header>
+
+  <h2>Papeete</h2>
+
+  <section class="bloc reverse">
+    <a href="https://www.robertwan.com/" target="_blank">
+<img src="musée de la perle.jpg" alt="musse">
+    </a>
+    
+    <div>
+      <h3>Le Musée de la perle</h3>
+      <p>
+        Le Musée de la Perle à Papeete, fondé par Robert WAN, est un lieu unique pour découvrir l'histoire et les secrets de la perliculture.
+         Inauguré le 20 octobre 1998, ce musée est dédié à la perle de Polynésie et offre une exposition permanente qui couvre divers aspects de la perle
+      </p>
+    </div>
+  </section>
+
+  <section class="bloc">
+    <a href="https://www.viator.com/fr-FR/Papeete-tours/Scuba-Diving/d5181-g17-c28901?m=27921&supag=1240250182124670&supca=676547614&supsc=dat-2329315384208195&supai=77515769591169&supdv=c&supnt=nt:o&suplp=186584&supli=229653&supti=dat-2329315384208195&tsem=true&supci=dat-2329315384208195&supkw=plong%C3%A9e%20sous%20marine%20papeete&&msclkid=f5e6d615a7691f7a6dc8bf55855c3921&gclid=f5e6d615a7691f7a6dc8bf55855c3921&gclsrc=3p.ds&gad_source=7&gad_campaignid=22457563909" target="_blank">
+  <img src="plonger-tahiti-polynesie-francaise.jpg" alt="Réserver la plongée">
+</a>
+    <div>
+      <h3>Plongée polynesie</h3>
+      <p>
+       Papeete, la capitale de Tahiti, est un point d'entrée principal vers les merveilles sous-marines de la Polynésie française. 
+       La région offre des plongées spectaculaires avec une faune marine riche et fascinante, comme des requins, des raies, des tortues, des dauphins et des baleines.
+      </p>
+    </div>
+  </section>
+
+  
+  <section class="bloc reverse">
+    <img src="Les-plus-belles-plages-de-papeete.jpg" alt="Plage papeete">
+    <div>
+      <h3>Plages diverses </h3>
+      <p>
+       La plage de la Pointe Vénus est particulièrement recommandée pour sa beauté et ses commodités. Elle est idéale pour les familles et les amateurs de plongée, offrant des sites de plongée avec masque et tuba, ainsi que de nombreux poissons colorés à observer. La plage de la Pointe Vénus est également appréciée des locaux pour son importance historique et ses monuments, comme un joli phare d'époque. 
+    </div>
+  </section>
+
+  <section class="infos">
+    <img src="papeete.gif" alt="Carte polynesie ">
+    <div>
+      <h3>Comment s’y rendre</h3>
+      <p>
+        Vol à l'aéroport de Faaa suivi de ferry au port Wharf pour aller sur l'isle de tahiti.
+      </p>
+<a href="https://www.agoda.com/fr-fr/hotel-sarah-nui/hotel/tahiti-pf.html?countryId=14&finalPriceView=2&isShowMobileAppPrice=false&cid=1905124&numberOfBedrooms=&familyMode=false&adults=2&children=0&rooms=1&maxRooms=0&checkIn=2025-12-20&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=1&showReviewSubmissionEntry=false&currencyCode=EUR&isFreeOccSearch=false&tag=desktop-c300-9d9cac65-6579-01b6-67c2-7613630bbf4f_p378066940&tspTypes=7%2C3&los=1&searchrequestid=69a0df26-a650-4d71-86cd-378c5d39274b&ds=vol749sn3AvtBFr2" target="_blank">
+<img src="papeete.png" alt="home to go" class="home to go">
+</a>
+      
+      <p class="promo">
+        Code <strong>movetravel10</strong> : -10% sur votre réservation.
+      </p>
+    </div>
+  </section>
+<a href="réservation.html" class="btn-reserver">✈️ Réserver</a>
+
+
+</body>
+</html>
+

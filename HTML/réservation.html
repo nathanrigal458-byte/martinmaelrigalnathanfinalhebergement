@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réservation - Move Travel</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f9ff;
+    }
+
+    header {
+      background: linear-gradient(135deg, #009dff, #005b99);
+      color: white;
+      padding: 20px 30px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    header img {
+      width: 50px;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 50px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    h2 {
+      color: #005b99;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    label {
+      font-weight: bold;
+      margin-top: 15px;
+      display: block;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin-top: 5px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 30px;
+      padding: 15px;
+      background: linear-gradient(135deg, #009dff, #005b99);
+      color: white;
+      border: none;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    .note {
+      font-size: 0.85rem;
+      margin-top: 15px;
+      color: #666;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.png" alt="Move Travel">
+  <h1>Move Travel</h1>
+</header>
+
+<div class="container">
+  <h2>Formulaire de réservation</h2>
+
+  <form>
+    <label>Nom</label>
+    <input type="text" placeholder="Dupont" required>
+
+    <label>Prénom</label>
+    <input type="text" placeholder="Jean" required>
+
+    <label>Email</label>
+    <input type="email" placeholder="jean@email.com" required>
+
+    <label>Téléphone</label>
+    <input type="tel" placeholder="06 00 00 00 00">
+
+    <label>Numéro de carte bancaire</label>
+    <input type="text" placeholder="XXXX XXXX XXXX XXXX" disabled>
+
+    <label>Date d’expiration</label>
+    <input type="text" placeholder="MM/AA" disabled>
+
+    <label>Cryptogramme</label>
+    <input type="text" placeholder="XXX" disabled>
+
+    <button type="submit">Confirmer la réservation</button>
+  </form>
+
+  <p class="note">
+    ⚠️ Les paiements sont gérés via nos partenaires sécurisés (Airbnb / Stripe).
+  </p>
+</div>
+
+</body>
+</html>

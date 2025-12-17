@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Voyages autour du monde</title>
+    <link rel="stylesheet" href="style.css">
+    <style>body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f9ff;
+    color: #333;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: linear-gradient(135deg, #009dff, #005b99);
+    color: white;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.header .logo {
+    width: 80px;
+}
+
+.header h1 {
+    font-size: 2.3rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+.intro {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.intro h2 {
+    font-size: 2rem;
+}
+
+.destinations ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.destinations li a {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    text-decoration: none;
+    background: white;
+    padding: 15px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.25s;
+}
+
+.destinations li a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+}
+
+.destinations img {
+    width: 120px;
+    border-radius: 8px;
+}
+
+.destinations span {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #005b99;
+}</style>
+</head>
+
+<body>
+
+<header class="header">
+    <img src="logo.png" alt="Logo Move Travel" class="logo">
+    <h1>Move Travel</h1>
+</header>
+
+<section class="intro">
+    <h2>Bienvenue sur notre site de voyages</h2>
+    <p>Voici les trois meilleures destinations  :</p>
+</section>
+
+<section class="destinations">
+    <ul>
+        <li>
+            <a href="grece.html"target="_blank">
+                <img src="greece-flag-1.jpg" alt="drapeau Grèce">
+                <span>La Grèce</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="polynesie.html"target="_blank">
+                <img src="drapeaupolynesie.jpg" alt="drapeau Polynésie">
+                <span>La Polynésie</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="bresil.html"target="_blank">
+                <img src="flagbrasil.jpg" alt="drapeau Brésil">
+                <span>Le Brésil</span>
+            </a>
+        </li>
+    </ul>
+</section>
+
+</body>
+</html>
+
+
+

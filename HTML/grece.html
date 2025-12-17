@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Grèce - Move Travel</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f9ff;
+      color: #333;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: linear-gradient(135deg, #009dff, #005b99);
+      padding: 15px 30px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 45px;
+    }
+
+    .site-name {
+      color: white;
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      margin-left: 20px;
+    }
+
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+
+    .page-header {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .page-header h1 {
+      font-size: 2.5rem;
+      color: #005b99;
+    }
+
+    .flag {
+      margin-top: 20px;
+      width: 120px;
+    }
+
+    h2 {
+      text-align: center;
+      margin: 30px 0;
+      color: #005b99;
+    }
+
+    h3 {
+      color: #005b99;
+    }
+
+    .bloc {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      max-width: 1000px;
+      margin: 40px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .bloc img {
+      width: 300px;
+      border-radius: 12px;
+    }
+
+    .bloc.reverse {
+      flex-direction: row-reverse;
+    }
+
+    .infos {
+      display: flex;
+      gap: 30px;
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .infos img {
+      width: 300px;
+      border-radius: 12px;
+    }
+
+    .airbnb {
+      width: 200px;
+      margin-top: 15px;
+    }
+
+    .promo {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #009dff;
+    }
+
+    @media (max-width: 768px) {
+      .nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .bloc,
+      .bloc.reverse,
+      .infos {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .bloc img,
+      .infos img {
+        width: 100%;
+        max-width: 350px;
+      }
+.btn-reserver {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+
+  background: linear-gradient(135deg, #009dff, #005b99);
+  color: white;
+
+  padding: 16px 28px;
+  border-radius: 40px;
+
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(0, 91, 153, 0.4);
+
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-reserver:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 91, 153, 0.6);
+}
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="nav">
+    <div class="nav-left">
+      <img src="logo.png" alt="Move Travel" class="logo">
+      <span class="site-name">Move Travel</span>
+    </div>
+
+    <div class="nav-links">
+      <a href="index1.html"target="_blank">Accueil</a>
+      <a href="bresil.html"target="_blank">Brésil</a>
+      <a href="polynesie.html"target="_blank">Polynésie</a>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <h1>La Grèce</h1>
+    <p>
+      La Grèce est un pays d'histoire et de richesses, considérée comme le berceau de la civilisation occidentale.
+    </p>
+    <img src="greece-flag-1.jpg" alt="Drapeau de la Grèce" class="flag">
+  </header>
+
+  <h2>Athènes</h2>
+
+  <section class="bloc reverse">
+    <img src="Temple-of-Zeus-Olympieion-1024x683.jpg.webp" alt="Temple">
+    <div>
+      <h3>Le Temple de Zeus</h3>
+      <p>
+        Le Temple de Zeus, également connu sous le nom d'Olympiéion, est un monument emblématique de la Grèce antique, situé à Athènes et à Olympie,
+         célèbre pour son architecture impressionnante et son histoire riche.
+      </p>
+    </div>
+  </section>
+
+  <section class="bloc">
+   <a href="https://fr.wikipedia.org/wiki/Acropole_d%27Ath%C3%A8nes" target="_blank">
+    <img src="Accropole.webp" alt="Acropole">
+   </a>
+    
+    <div>
+      <h3>L'acropole</h3>
+      <p>
+        L'Acropole d'Athènes est un site emblématique de la Grèce antique, célèbre pour ses monuments historiques, 
+        notamment le Parthénon, et classée au patrimoine mondial de l'UNESCO.
+      </p>
+    </div>
+  </section>
+
+  
+  <section class="bloc reverse">
+    <img src="Acropole-scaled.jpeg" alt="Panthéon">
+    <div>
+      <h3>Panthéon</h3>
+      <p>
+        Le Parthénon est un monument emblématique de l'Antiquité, situé sur l'Acropole d'Athènes. 
+        Il a été construit entre 447 et 432 av. J.-C. pour abriter la statue chryséléphantine d'Athéna et pour célébrer la puissance de la cité.
+    </div>
+  </section>
+
+  <section class="infos">
+    <img src="athens-attractions-map.jpg" alt="Carte d'Athànes">
+    <div>
+      <h3>Comment s’y rendre</h3>
+      <p>
+        Vol à l'aéroport international eleftherios-venizelos
+      </p>
+<a href="https://www.hometogo.fr/search/5460aeae9bb9a?bounds=38.03575%2C23.68586%3B37.94592%2C23.79092" target="_blank">
+<img src="location.png" alt="home to go" class="home to go">
+</a>
+      
+      <p class="promo">
+        Code <strong>movetravel10</strong> : -10% sur votre réservation.
+      </p>
+    </div>
+  </section>
+<a href="réservation.html" class="btn-reserver">✈️ Réserver</a>
+
+
+</body>
+</html>
+
